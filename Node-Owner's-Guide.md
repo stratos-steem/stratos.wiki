@@ -30,7 +30,7 @@ Set up state file. You have two choices here: either replay the entire history o
 
 ### 4.
 
-Run `npm start`. Running `npm start` will start the node and REST server.
+Run `npm start`. Running `npm start` will start the node and REST API.
 
 ## Updating
 
