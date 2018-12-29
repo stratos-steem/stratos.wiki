@@ -32,6 +32,8 @@ Run `npm start`. Running `npm start` will start the node and REST server.
 
 ## Updating
 
+When a new release is created, you will usually have a few days before the version update occurs. Use those days to download the new release (preserving the current state file) and restart your node. Then it will update automatically once it reaches a certain block.
+
 ## Tips
 
-* Watch for releases in the Github repository so you will be notified when the code is updated.
+* Watch for releases in the Github repository so you will be notified when the node is updated.
