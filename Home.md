@@ -4,4 +4,5 @@ If you don't know what Engine is, read the [README](https://github.com/nicholas-
 
 ### Table of Contents
 
-* 
+* [List of Public Nodes](https://github.com/nicholas-2/engine-steem/wiki/Public-Nodes)
+* [Node Owner's Guide](https://github.com/nicholas-2/engine-steem/wiki/Node-Owner's-Guide)
