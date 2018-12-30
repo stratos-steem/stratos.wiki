@@ -16,5 +16,5 @@ If you don't know what Engine is, read the [README](https://github.com/nicholas-
 ### Subapp Documentation
 
 * [General Commands and API]( https://github.com/nicholas-2/engine-steem/wiki/General-App-Commands-&-API)
-* [Token](https://github.com/nicholas-2/engine-steem/wiki/Subapp:-Token)
+* [ENGN Token](https://github.com/nicholas-2/engine-steem/wiki/Subapp:-Token)
 * [Decentralized Exchange ENGN/STEEM](https://github.com/nicholas-2/engine-steem/wiki/Subapp:-ENGN-STEEM-DEX)
