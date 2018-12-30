@@ -2,7 +2,7 @@ The token subapp represents the ENGN token.
 
 ## Operations
 
-`token_send` - Send [amount] tokens to [to].
+`token_send` - Send [amount] milliENGN to [to].
 
 ## CLI Commands
 
