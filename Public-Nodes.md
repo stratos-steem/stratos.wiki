@@ -4,7 +4,7 @@ None
 
 ## Network 2 - Testnet A - For Node Development (not yet pushed to mainnet)
 
-None
+@shredz7 (@nicholas-2 on Github)'s Node - https://testnet-2-engine-node.herokuapp.com/
 
 ## Network 3 - Testnet B - For Node Development (not yet pushed to mainnet)
 
