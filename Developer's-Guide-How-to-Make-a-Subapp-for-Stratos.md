@@ -1,8 +1,8 @@
-# How to Make a SubApp for Engine
+# How to Make a SubApp for Stratos 
 
 ## The Idea
 
-First create an issue on the Github repository containing an idea for a subapp for Engine (also create a post on Steem in the #engine-grant tag if you want to receive payment for the idea in ENGN once the mainnet is launched). This can start as nothing but a simple idea, but over time we can keep discussing it to the point that we have a layout of each operation and it's function. Then you or someone else can start working on it as a subapp.
+First create an issue on the Github repository containing an idea for a subapp for Stratos (also create a post on Steem in the #stratos-grant tag if you want to receive payment for the idea in SRTS once the mainnet is launched). This can start as nothing but a simple idea, but over time we can keep discussing it to the point that we have a layout of each operation and it's function. Then you or someone else can start working on it as a subapp.
 
 ## Development
 
@@ -47,4 +47,4 @@ Development should be accompanied by testing of the project through Mocha and Ch
 
 ## Pull Request
 
-Create a pull request of your work linking to the issue where it was decided to develop further. Create a post on Steem with the #engine-grant to accompany the pull request and you can receive payment in ENGN once the mainnet is launched.
+Create a pull request of your work linking to the issue where it was decided to develop further. Create a post on Steem with the #stratos-grant to accompany the pull request and you can receive payment in SRTS once the mainnet is launched.
