@@ -2,7 +2,7 @@ This subapp allows users to exchange SRTS for STEEM through a half-DEX. There ar
 
 ## Operations
 
-`dex_sell_order` - Create a sell order for [engine] mSRTS and [steem] mSteem
+`dex_sell_order` - Create a sell order for [stratos] mSRTS and [steem] mSteem
 
 `dex_cancel_sell` - Cancel your sell order of id [id]. 
 
@@ -12,7 +12,7 @@ This subapp allows users to exchange SRTS for STEEM through a half-DEX. There ar
 
 `dex` - Print out open sell orders in DEX in a human readable fashion. For computer-readable see API.
 
-`dex_sell_order [engine] [steem]` - Create a sell order for [engine] mSRTS and [steem] mSTEEM.
+`dex_sell_order [stratos] [steem]` - Create a sell order for [stratos] mSRTS and [steem] mSTEEM.
 
 `dex_cancel_sell [id]` - Cancel your sell order of id [id]
 
