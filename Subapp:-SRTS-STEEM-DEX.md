@@ -1,8 +1,8 @@
-This subapp allows users to exchange ENGN for STEEM through a half-DEX. There are no buy orders, only sell orders that can be filled by other users (buying). Each user has an array of sell orders; sell orders are identified by their seller username and id.
+This subapp allows users to exchange SRTS for STEEM through a half-DEX. There are no buy orders, only sell orders that can be filled by other users (buying). Each user has an array of sell orders; sell orders are identified by their seller username and id.
 
 ## Operations
 
-`dex_sell_order` - Create a sell order for [engine] mENGN and [steem] mSteem
+`dex_sell_order` - Create a sell order for [engine] mSRTS and [steem] mSteem
 
 `dex_cancel_sell` - Cancel your sell order of id [id]. 
 
@@ -12,7 +12,7 @@ This subapp allows users to exchange ENGN for STEEM through a half-DEX. There ar
 
 `dex` - Print out open sell orders in DEX in a human readable fashion. For computer-readable see API.
 
-`dex_sell_order [engine] [steem]` - Create a sell order for [engine] mENGN and [steem] mSTEEM.
+`dex_sell_order [engine] [steem]` - Create a sell order for [engine] mSRTS and [steem] mSTEEM.
 
 `dex_cancel_sell [id]` - Cancel your sell order of id [id]
 
