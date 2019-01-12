@@ -6,7 +6,7 @@ This subapp allows users to exchange SRTS for STEEM through a half-DEX. There ar
 
 `dex_cancel_sell` - Cancel your sell order of id [id]. 
 
-`transfer` - Fill a sell order of user [to]. Transfer must be in the form `!engine_[insert network id here]_dex_buy [id]` where [id] is the id of the order to fill.
+`transfer` - Fill a sell order of user [to]. Transfer must be in the form `!stratos_[insert network id here]_dex_buy [id]` where [id] is the id of the order to fill.
 
 ## CLI Commands
 
