@@ -1,1 +1,1 @@
-Join the Engine discord at https://discord.gg/HBGZw8d for help with any of these guides and discussion about the future of the project.
+Join the Stratos discord at https://discord.gg/HBGZw8d for help with any of these guides and discussion about the future of the project.
