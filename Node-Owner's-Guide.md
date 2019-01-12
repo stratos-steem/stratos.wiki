@@ -26,7 +26,7 @@ Environment variables actually don't *have* to be configured to get a functional
 
 ### 3.
 
-Set up state file. You have two choices here: either replay the entire history of the Engine DApp for security or receive a recent state file from one of the [Public Nodes](https://github.com/nicholas-2/engine-steem/wiki/Public-Nodes). If you want to replay the history, skip this step, but if you want to start at the current state then go to /state on one of the [Public Nodes](https://github.com/nicholas-2/engine-steem/wiki/Public-Nodes) on the network ID you will be running your node using or get that state from someone on the discord, etc. Copy that state into a file state.json in the engine-steem directory (which contains package.json). 
+Set up state file. You have two choices here: either replay the entire history of the Stratos DApp for security or receive a recent state file from one of the [Public Nodes](https://github.com/stratos-steem/stratos/wiki/Public-Nodes). If you want to replay the history, skip this step, but if you want to start at the current state then go to /state on one of the Public Nodes on the network ID you will be running your node using or get that state from someone on the discord, etc. Copy that state into a file state.json in the stratos-steem directory (which contains package.json). 
 
 ### 4.
 
