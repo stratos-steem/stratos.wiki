@@ -16,5 +16,5 @@ If you don't know what Stratos is, read the [README](https://github.com/stratos-
 ### Subapp Documentation
 
 * [General Commands and API]( https://github.com/stratos-steem/stratos/wiki/General-App-Commands-&-API)
-* [ENGN Token](https://github.com/stratos-steem/stratos/wiki/Subapp:-Token)
-* [Decentralized Exchange ENGN/STEEM](https://github.com/stratos-steem/stratos/wiki/Subapp:-ENGN-STEEM-DEX)
+* [SRTS Token](https://github.com/stratos-steem/stratos/wiki/Subapp:-Token)
+* [Decentralized Exchange SRTS/STEEM](https://github.com/stratos-steem/stratos/wiki/Subapp:-SRTS-STEEM-DEX)
