@@ -7,7 +7,7 @@ If you don't know what Stratos is, read the [README](https://github.com/stratos-
 ### Guides
 
 * [Node Owner's Guide](https://github.com/stratos-steem/stratos/wiki/Node-Owner's-Guide)
-* [Developer Guide](https://github.com/stratos-steem/stratos/wiki/Developer's-Guide----How-to-Make-a-Subapp-for-Engine)
+* [Developer Guide](https://github.com/stratos-steem/stratos/wiki/Developer's-Guide-How-to-Make-a-Subapp-for-Stratos)
 
 ### Info
 
