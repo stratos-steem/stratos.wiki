@@ -19,3 +19,4 @@ If you don't know what Stratos is, read the [README](https://github.com/stratos-
 * [SRTS Token](https://github.com/stratos-steem/stratos/wiki/Subapp:-Token)
 * [Decentralized Exchange SRTS/STEEM](https://github.com/stratos-steem/stratos/wiki/Subapp:-SRTS-STEEM-DEX)
 * [Grant Distribution](https://github.com/stratos-steem/stratos/wiki/Subapp:-Grant-Distribution)
+* [Communities](https://github.com/stratos-steem/stratos/wiki/Subapp:-Communities)
