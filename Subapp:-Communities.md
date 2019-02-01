@@ -17,7 +17,15 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 ## CLI Commands
 
+`communities_create [id]`
 
+`communities_grant_role [role] [receiver] [community]`
+
+`communities_post [permlink] [community]` - This is just used for testing posting using communities. It generates a post with a title 'Test post' to a community.
+
+`communities_block_post [permlink] [author] [community]`
+
+`communities_feature [permlink] [author] [community]`
 
 ## API
 
