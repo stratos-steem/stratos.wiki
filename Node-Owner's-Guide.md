@@ -24,6 +24,8 @@ Environment variables actually don't *have* to be configured to get a functional
 
 `PORT` - The port to bind the REST API to.
 
+`NOSYNC` - If this is `true` then the node will not attempt to sync with the rest of the network and ignore all transactions it missed. This is perfect if you are not trying to make consensus and are in a testing environment where you want to get the node set up quick. But DO NOT use this on the mainnet or for anything other than testing.
+
 ### 3.
 
 Set up state file. You have two choices here: either replay the entire history of the Stratos DApp for security or receive a recent state file from one of the [Public Nodes](https://github.com/stratos-steem/stratos/wiki/Public-Nodes). If you want to replay the history, skip this step, but if you want to start at the current state then go to /state on one of the Public Nodes on the network ID you will be running your node using or get that state from someone on the discord, etc. Copy that state into a file state.json in the stratos-steem directory (which contains package.json). 
