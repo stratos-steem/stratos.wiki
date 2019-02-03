@@ -37,6 +37,3 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 `/communities/[community]` - Gets the metadata and roles for community [community].
 
 `/communities/@[author]/[permlink]/community` - Gets the community for the post [author]/[permlink].
-
-
-THIS IS AN INCOMPLETE DOCUMENTATION. FULL DOCS WILL BE COMPLETED SHORTLY
