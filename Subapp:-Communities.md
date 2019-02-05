@@ -37,3 +37,9 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 `/communities/[community]` - Gets the metadata and roles for community [community].
 
 `/communities/@[author]/[permlink]/community` - Gets the community for the post [author]/[permlink].
+
+`/communities/search/[filter]?sort=[sort]&limit=[limit]&search=[search]` - Gets a list of communities filtered by the [filter], which can either be `name`, `dailyposts`, `date`, or `posts` (default). [sort] is which direction to sort the values in, can either be `lowest` or `highest` (default) first. For example, with [filter]=`date` and [sort]=`highest`, then the newest communities will be given first. The amount of communities to get is [limit], default 100. 
+
+If `name` is the filter, then communities are sorted by daily posts but only communities which contain [search] are shown. For example, with [search]=photo and [filter]=name communities photography, beach-photos, and photorealistic-renders will be returned, in order of the amount of posts they have daily.
+
+Daily posts are calculated every 8 hours by getting the amount of posts for each community over the past 24 hours.
