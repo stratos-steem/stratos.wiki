@@ -3,7 +3,7 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 ## Operations
 
 
-`cmmts_create` - Creates a community of id [id].
+`transfer` - Any transfer with value of exactly 1.000 STEEM sent to @shredz7 with memo `stratos_[NETWORK_ID]_cmmts_create [id]` creates a community with id [id].
 
 `cmmts_grant_role` - Grants role [role] to [receiver] in community [community].
 
@@ -16,8 +16,6 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
 
 ## CLI Commands
-
-`communities_create [id]`
 
 `communities_grant_role [role] [receiver] [community]`
 
