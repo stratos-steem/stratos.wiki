@@ -13,6 +13,10 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community.
 
+`cmmts_pin` - Pins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_feature` but different id.
+
+`cmmts_unpin` - Unpins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_pin` but different id.
+
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
 
 ## CLI Commands
@@ -25,12 +29,18 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `communities_feature [permlink] [author] [community]`
 
+`communities_pin [permlink] [author] [community]`
+
+`communities_unpin [permlink] [author] [community]`
+
 ## API
 
 
 `/communities/[community]/new?limit=[limit]` - Gets the latest [limit] new posts from community [community].
 
 `/communities/[community]/featured?limit=[limit]` - Gets the latest [limit] featured posts from community [community].
+
+`/communities/[community]/pinned` - Gets the pinned posts from community [community].
 
 `/communities/[community]` - Gets the metadata and roles for community [community].
 
