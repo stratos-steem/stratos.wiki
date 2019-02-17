@@ -26,6 +26,11 @@ Environment variables actually don't *have* to be configured to get a functional
 
 `DB_HOST` - The host name of the database if using PostgreSQL (if using local database, do not set this).
 
+`DB_USER` - The username of the login for the database if using PostgreSQL (if using local database, do not set this).
+
+`DB_PASS` - The password of the login for the database if using PostgreSQL (if using local database, do not set this).
+
+`DB_NAME` - The name of the database if using PostgreSQL (if using local database, do not set this).
 
 `LOG_QUERIES` - If set to true, will log all queries sent to the database. Good for debugging.
 
