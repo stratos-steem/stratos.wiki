@@ -36,17 +36,17 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 ## API
 
 
-`/communities/[community]/new?limit=[limit]` - Gets the latest [limit] new posts from community [community].
+`/communities/[community]/new?limit=[limit]&offset=[offset]` - Gets the latest [limit] new posts from community [community].
 
-`/communities/[community]/featured?limit=[limit]` - Gets the latest [limit] featured posts from community [community].
+`/communities/[community]/featured?limit=[limit]&offset=[offset]` - Gets the latest [limit] featured posts from community [community].
 
-`/communities/[community]/pinned` - Gets the pinned posts from community [community].
+`/communities/[community]/pinned?limit=[limit]&offset=[offset]` - Gets the pinned posts from community [community].
 
 `/communities/[community]` - Gets the metadata and roles for community [community].
 
 `/communities/@[author]/[permlink]/community` - Gets the community for the post [author]/[permlink].
 
-`/communities/search/[filter]?sort=[sort]&limit=[limit]&search=[search]` - Gets a list of communities filtered by the [filter], which can either be `name`, `dailyposts`, `weeklyusers`, `date`, or `posts` (default). [sort] is which direction to sort the values in, can either be `lowest` or `highest` (default) first. For example, with [filter]=`date` and [sort]=`highest`, then the newest communities will be given first. The amount of communities to get is [limit], default 100. 
+`/communities/search/[filter]?sort=[sort]&limit=[limit]&offset=[offset]&search=[search]` - Gets a list of communities filtered by the [filter], which can either be `name`, `dailyposts`, `weeklyusers`, `date`, or `posts` (default). [sort] is which direction to sort the values in, can either be `lowest` or `highest` (default) first. For example, with [filter]=`date` and [sort]=`highest`, then the newest communities will be given first. The amount of communities to get is [limit], default 100. 
 
 If `name` is the filter, then communities are sorted by daily posts but only communities which contain [search] are shown. For example, with [search]=photo and [filter]=name communities photography, beach-photos, and photorealistic-renders will be returned, in order of the amount of posts they have daily.
 
