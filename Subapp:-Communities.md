@@ -9,6 +9,31 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_remove_role` - Grants role [role] from [receiver] in community [community].
 
+`cmmts_bulk_role_update` - Has the same effect as broadcasting a group of the above two operations. Here is an example json:
+
+```
+{
+  community: 'steempeak',
+  operations: [
+    {
+      updateType: 'remove',   // Remove shredz7 from being mod.
+      role: 'mod',
+      receiver: 'shredz7'
+    },
+    {
+      updateType: 'add',   // Add asgarth as admin.
+      role: 'admin',
+      receiver: 'asgarth'
+    },
+    {
+      updateType: 'add',   // Add jarvie as author.
+      role: 'author',
+      receiver: 'jarvie'
+    }
+  ]
+}
+```
+
 `cmmts_block_post` - Blocks a post with author [author] and permlink [permlink] in community.[community].
 
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community.
@@ -32,6 +57,8 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 `communities_pin [permlink] [author] [community]`
 
 `communities_unpin [permlink] [author] [community]`
+
+`communities_bulk_role_update [community] : [updateType] [receiver] [role] : [updateType] [receiver] [role]...` - Where updateType is either add or remove.
 
 ## API
 
