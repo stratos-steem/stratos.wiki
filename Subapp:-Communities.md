@@ -44,6 +44,8 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
 
+One other note: communities posts are shown on blogs and feeds always unless the `hidden` property is set to true in the json metadata. If the property `hidden` is set to true on a post, all interfaces which support communities should not show that post on blogs or feeds, only directly when viewing or in a community. This allows smaller posts such as those by dlike or actifit to not 'spam' interfaces more focused on blogging.
+
 ## CLI Commands
 
 `communities_grant_role [role] [receiver] [community]`
@@ -78,3 +80,4 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 If `name` is the filter, then communities are sorted by daily posts but only communities which contain [search] are shown. For example, with [search]=photo and [filter]=name communities photography, beach-photos, and photorealistic-renders will be returned, in order of the amount of posts they have daily.
 
 Daily posts and weekly users are calculated every 8 hours by getting the amount of posts for each community over the past 24 hours.
+
