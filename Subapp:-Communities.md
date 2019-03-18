@@ -44,7 +44,7 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
 
-One other note: communities posts are shown on blogs and feeds always unless the `hidden` property is set to true in the json metadata. If the property `hidden` is set to true on a post, all interfaces which support communities should not show that post on blogs or feeds, only directly when viewing or in a community. This allows smaller posts such as those by dlike or actifit to not 'spam' interfaces more focused on blogging.
+One other note: communities posts are shown on blogs and feeds always unless the `hidden` property is set to true in the json metadata. If the property `hidden` is set to true on a post, all interfaces which support communities should not show that post on blogs or feeds, only directly when viewing, in a community, or on other pages such as tag trending, new, etc. This allows smaller posts such as those by dlike or actifit to not 'spam' interfaces more focused on blogging.
 
 ## CLI Commands
 
