@@ -75,9 +75,9 @@ One other note: communities posts are shown on blogs and feeds always unless the
 
 `/communities/@[author]/[permlink]/community` - Gets the community for the post [author]/[permlink].
 
-`/communities/search/[filter]?sort=[sort]&limit=[limit]&offset=[offset]&search=[search]` - Gets a list of communities filtered by the [filter], which can either be `name`, `dailyposts`, `weeklyusers`, `date`, or `posts` (default). [sort] is which direction to sort the values in, can either be `lowest` or `highest` (default) first. For example, with [filter]=`date` and [sort]=`highest`, then the newest communities will be given first. The amount of communities to get is [limit], default 100. 
+`/communities/search/[filter]?sort=[sort]&limit=[limit]&offset=[offset]&search=[search]` - Gets a list of communities filtered by the [filter], which can either be `name`, `weeklyposts`, `weeklyusers`, `date`, or `posts` (default). [sort] is which direction to sort the values in, can either be `lowest` or `highest` (default) first. For example, with [filter]=`date` and [sort]=`highest`, then the newest communities will be given first. The amount of communities to get is [limit], default 100. 
 
-If `name` is the filter, then communities are sorted by daily posts but only communities which contain [search] are shown. For example, with [search]=photo and [filter]=name communities photography, beach-photos, and photorealistic-renders will be returned, in order of the amount of posts they have daily.
+If `name` is the filter, then communities are sorted by weekly posts but only communities which contain [search] are shown. For example, with [search]=photo and [filter]=name communities photography, beach-photos, and photorealistic-renders will be returned, in order of the amount of posts they have weekly.
 
-Daily posts and weekly users are calculated every 8 hours by getting the amount of posts for each community over the past 24 hours.
+Weekly posts and weekly users are calculated every 8 hours (staggered).
 
