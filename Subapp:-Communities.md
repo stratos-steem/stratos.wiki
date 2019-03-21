@@ -36,7 +36,9 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_block_post` - Blocks a post with author [author] and permlink [permlink] in community.[community].
 
-`cmmts_feature` - Features a post with author [author] and permlink [permlink] in community.
+`cmmts_feature` - Features a post with author [author] and permlink [permlink] in community [community].
+
+`cmmts_unfeature` - Unfeatures a post with author [author] and permlink [permlink] in community [community].
 
 `cmmts_pin` - Pins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_feature` but different id.
 
@@ -55,6 +57,8 @@ One other note: communities posts are shown on blogs and feeds always unless the
 `communities_block_post [permlink] [author] [community]`
 
 `communities_feature [permlink] [author] [community]`
+
+`communities_unfeature [permlink] [author] [community]`
 
 `communities_pin [permlink] [author] [community]`
 
