@@ -38,6 +38,10 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_unblock_post` - Unblocks a post with author [author] and permlink [permlink] in community [community]. Same as above operation but with a different id.
 
+`cmmts_block_user` - Blocks user [receiver] in community [community].
+
+`cmmts_unblock_user` - Unblocks user [receiver] in community [community]. Same as above operation but with a different id.
+
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community [community].
 
 `cmmts_unfeature` - Unfeatures a post with author [author] and permlink [permlink] in community [community].
@@ -59,6 +63,10 @@ One other note: communities posts are shown on blogs and feeds always unless the
 `communities_block_post [permlink] [author] [community]`
 
 `communities_unblock_post [permlink] [author] [community]`
+
+`communities_block_user [receiver] [community]`
+
+`communities_unblock_user [receiver] [community]`
 
 `communities_feature [permlink] [author] [community]`
 
