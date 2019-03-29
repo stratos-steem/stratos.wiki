@@ -1,15 +1,39 @@
 Communities implementation, similar to as described in the [2017 roadmap for Steem](https://steem.com/2017roadmap.pdf).
 
+Every community has an id (name) which consists of 3-20 characters which are lowercase letters, numbers, . or -. Each of these communities has a metadata which includes details such as a profile image and description, which is stored as plaintext (interpreted as json by the interfaces). These communities have a set of members, each of which has a role of one of `owner`, `admin`, `mod` (moderator), `author`, or `blocked`. These each have the following abilities shown in the chart below with some exceptions:
 
+![](https://i.ibb.co/YkS0Fz2/image.png)
+
+The exceptions are:
+* Any user can remove themselves from a role that they occupy (with exception to `blocked` of course). 
+* Moderators cannot add the user @eo to authorship. Only admins can.
+
+When the (nonexistent) user @eo (stands for everyone) is granted the role of `author`, the community is public and anyone can post in it unless they have the role `blocked`.
 
 ## Operations
 
 
 `transfer` - Any transfer with value of exactly 1.000 STEEM sent to @shredz7 with memo `stratos_[NETWORK_ID]_cmmts_create [id]` creates a community with id [id].
 
-`cmmts_grant_role` - Grants role [role] to [receiver] in community [community].
+`cmmts_grant_role` - Grants role [role] to [receiver] in community [community]. Example:
+
+```
+{
+  role: "admin",
+  receiver: "roadscape",
+  community: "stratos"
+}
+```
 
 `cmmts_remove_role` - Grants role [role] from [receiver] in community [community].
+
+```
+{
+  role: "blocked",
+  receiver: "asgarth",
+  community: "colorado"
+}
+```
 
 `cmmts_bulk_role_update` - Has the same effect as broadcasting a group of the above two operations. Here is an example json:
 
@@ -38,7 +62,16 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 
 `cmmts_block_post` - Blocks a post with author [author] and permlink [permlink] in community [community].
 
+```
+{
+  author: "shredz7",
+  permlink: "off-topic-post",
+  community: "stratos"
+}
+```
+
 `cmmts_unblock_post` - Unblocks a post with author [author] and permlink [permlink] in community [community]. Same as above operation but with a different id.
+
 
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community [community].
 
