@@ -72,14 +72,47 @@ When the (nonexistent) user @eo (stands for everyone) is granted the role of `au
 
 `cmmts_unblock_post` - Unblocks a post with author [author] and permlink [permlink] in community [community]. Same as above operation but with a different id.
 
+```
+{
+  author: "asgarth",
+  permlink: "on-topic-post",
+  community: "stratos"
+}
+```
+
 
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community [community].
 
+```
+{
+  author: "roadscape",
+  permlink: "awesome-post",
+  community: "steemit"
+}
+```
+
 `cmmts_unfeature` - Unfeatures a post with author [author] and permlink [permlink] in community [community].
+
+```
+{
+  author: "shredz7",
+  permlink: "not-so-great-post",
+  community: "bitcoin"
+}
+```
 
 `cmmts_pin` - Pins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_feature` but different id.
 
+```
+{
+  author: "shredz7",
+  permlink: "not-so-great-post",
+  community: "bitcoin"
+}
+```
+
 `cmmts_unpin` - Unpins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_pin` but different id.
+
 
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
 
