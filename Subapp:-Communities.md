@@ -106,15 +106,29 @@ When the (nonexistent) user @eo (stands for everyone) is granted the role of `au
 ```
 {
   author: "shredz7",
-  permlink: "not-so-great-post",
-  community: "bitcoin"
+  permlink: "rules-for-stratos-community",
+  community: "stratos"
 }
 ```
 
 `cmmts_unpin` - Unpins a post with author [author] and permlink [permlink] in community. Same data as `cmmts_pin` but different id.
 
+```
+{
+  author: "aggroed",
+  permlink: "unpin-this-post",
+  community: "steem-monsters"
+}
+```
 
 `cmmts_update_meta` - Updates the metadata of community [community] to [metadata].
+
+```
+{
+  community: "test",
+  metadata: "Metadata here! asdfasd"
+}
+```
 
 One other note: communities posts are shown on blogs and feeds always unless the `hidden` property is set to true in the json metadata. If the property `hidden` is set to true on a post, all interfaces which support communities should not show that post on blogs or feeds, only directly when viewing, in a community, or on other pages such as tag trending, new, etc. This allows smaller posts such as those by dlike or actifit to not 'spam' interfaces more focused on blogging.
 
