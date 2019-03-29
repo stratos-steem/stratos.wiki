@@ -10,6 +10,8 @@ The exceptions are:
 
 When the (nonexistent) user @eo (stands for everyone) is granted the role of `author`, the community is public and anyone can post in it unless they have the role `blocked`.
 
+Side note: Currently all Stratos operations are prefixed by `stratos_[NETWORK_ID]_` which differentiates these operations from other soft-consensus apps and other networks. The mainnet is network id 0, while testnet is anywhere from 2-4 with certain ones designated for certain uses. Currently all in-development Stratos is done on network id 2.
+
 ## Operations
 
 
