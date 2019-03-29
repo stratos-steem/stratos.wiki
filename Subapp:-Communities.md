@@ -1,5 +1,7 @@
 Communities implementation, similar to as described in the [2017 roadmap for Steem](https://steem.com/2017roadmap.pdf).
 
+
+
 ## Operations
 
 
@@ -37,10 +39,6 @@ Communities implementation, similar to as described in the [2017 roadmap for Ste
 `cmmts_block_post` - Blocks a post with author [author] and permlink [permlink] in community [community].
 
 `cmmts_unblock_post` - Unblocks a post with author [author] and permlink [permlink] in community [community]. Same as above operation but with a different id.
-
-`cmmts_block_user` - Blocks user [receiver] in community [community].
-
-`cmmts_unblock_user` - Unblocks user [receiver] in community [community]. Same as above operation but with a different id.
 
 `cmmts_feature` - Features a post with author [author] and permlink [permlink] in community [community].
 
