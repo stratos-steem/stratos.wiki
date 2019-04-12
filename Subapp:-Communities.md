@@ -12,6 +12,8 @@ When the (nonexistent) user @eo (stands for everyone) is granted the role of `au
 
 Side note: Currently all Stratos operations are prefixed by `stratos_[NETWORK_ID]_` which differentiates these operations from other soft-consensus apps and other networks. The mainnet is network id 0, while testnet is anywhere from 2-4 with certain ones designated for certain uses. Currently all in-development Stratos is done on network id 2.
 
+Posting to a community is done by setting the value of `stratos_[NETWORK_ID]_communities_post` in the `json_metadata` to be the id of the community to post to.
+
 ## Operations
 
 
